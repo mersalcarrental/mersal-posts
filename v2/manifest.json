@@ -598,5 +598,29 @@
   "type": "highlight_cover",
   "icon": "convertible",
   "file": "hl_convertible.jpg"
+ },
+ {
+  "type": "story_promo",
+  "name": "why",
+  "file": "s_promo_why.jpg",
+  "title_en": "Why Mersal"
+ },
+ {
+  "type": "story_promo",
+  "name": "airport",
+  "file": "s_promo_airport.jpg",
+  "title_en": "Airport arrival"
+ },
+ {
+  "type": "story_promo",
+  "name": "style",
+  "file": "s_promo_style.jpg",
+  "title_en": "Pick your style"
+ },
+ {
+  "type": "story_promo",
+  "name": "where",
+  "file": "s_promo_where.jpg",
+  "title_en": "Where to today"
  }
 ]
